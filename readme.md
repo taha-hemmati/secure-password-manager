@@ -1,4 +1,4 @@
-# 🔐 Secure Password Manager v1.0
+#  Secure Password Manager v1.0
 
 A command-line Password Manager developed in Python as part of my journey in learning cybersecurity and software development.
 
@@ -6,7 +6,7 @@ This project was designed and implemented from scratch to practice programming f
 
 ---
 
-## 📌 Project Overview
+##  Project Overview
 
 This application allows users to:
 
@@ -20,7 +20,7 @@ The project follows a modular structure using Python functions to improve readab
 
 ---
 
-## 🛠 Technologies Used
+##  Technologies Used
 
 ### Programming Language
 
@@ -38,7 +38,7 @@ The project follows a modular structure using Python functions to improve readab
 
 ---
 
-## 📁 Project Structure
+##  Project Structure
 
 text
 Secure_Password_Manager/
@@ -50,7 +50,7 @@ Secure_Password_Manager/
 
 ---
 
-## 🚧 Challenges Solved
+##  Challenges Solved
 
 During development, I solved several programming challenges, including:
 
@@ -63,7 +63,7 @@ During development, I solved several programming challenges, including:
 
 ---
 
-## 🚀 Future Development
+##  Future Development
 
 Planned improvements include:
 
@@ -77,7 +77,7 @@ Planned improvements include:
 
 ---
 
-## 📖 About This Project
+##  About This Project
 
 This is one of the first projects in my programming portfolio.
 
@@ -86,7 +86,7 @@ This project represents the beginning of my journey toward Computer Science, Cyb
 
 ---
 
-## 🎯 Learning Goal
+##  Learning Goal
 
 This project is part of my long-term preparation for studying Computer Science and Cybersecurity.
 
@@ -94,7 +94,7 @@ Every project in my portfolio is built to strengthen my programming, software en
 
 ---
 
-## 👤 Author
+##  Author
 
 Mohammad Taha
 
@@ -104,9 +104,9 @@ Building practical projects to improve programming, problem-solving, and softwar
 
 ---
 
-## 📌 Project Status
+##  Project Status
 
-✅ Completed
+ Completed
 
 Current Version: v1.0
 
